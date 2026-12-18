@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="ISO-8859-1">
+  <title>Doctor Login Portal</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #ffe4ec, #fbc2eb, #f5d5f5);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .login-container {
+      background: #fff8fb;
+      padding: 50px 40px;
+      border-radius: 20px;
+      box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+      width: 360px;
+      text-align: center;
+      border: 1px solid #fcd6e5;
+    }
+
+    .login-container h2 {
+      margin-bottom: 25px;
+      color: #c94f7c;
+      font-size: 26px;
+    }
+
+    label {
+      display: block;
+      text-align: left;
+      margin-bottom: 5px;
+      color: #b35b7a;
+      font-weight: 600;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 12px 15px;
+      margin-bottom: 20px;
+      border: 1px solid #f4b9cd;
+      border-radius: 10px;
+      background: #fff;
+      transition: border 0.3s, box-shadow 0.3s;
+    }
+
+    input[type="email"]:focus,
+    input[type="password"]:focus {
+      border: 1px solid #d94f70;
+      box-shadow: 0 0 5px rgba(217, 79, 112, 0.3);
+      outline: none;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px 0;
+      background: #d94f70;
+      color: white;
+      border: none;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background: #c43d64;
+      transform: translateY(-2px);
+    }
+
+    button:active {
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="login-container">
+    <h2>Patient Login</h2>
+    <form action="Login_Patient" method="post">
+      <label for="email">Email</label>
+      <input type="email" name="pemail" placeholder="Enter your email" required>
+
+      <label for="password">Password</label>
+      <input type="password" name="ppassword" placeholder="Enter your password" required>
+
+      <button type="submit">Login</button>
+    </form>
+  </div>
+
+</body>
+</html>

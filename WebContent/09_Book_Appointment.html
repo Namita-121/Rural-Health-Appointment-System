@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Book Appointment</title>
+  <style>
+    body {
+      background-color: #F8C8DC;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    form {
+      background-color: #ffffff;
+      padding: 30px 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      width: 320px;
+    }
+
+    form label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 600;
+      color: #444;
+    }
+
+    form input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 1px solid #f4c1c1;
+      border-radius: 6px;
+      background-color: #fff0f5;
+      transition: border-color 0.3s;
+    }
+
+    form input[type="text"]:focus {
+      border-color: #fdaaaa;
+      outline: none;
+    }
+
+    button[type="submit"] {
+      background-color: #fdaaaa;
+      color: #fff;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button[type="submit"]:hover {
+      background-color: #f97c7c;
+    }
+  </style>
+</head>
+<body>
+  <form action="Book_Appointments" method="post">
+  
+ 
+    
+    <!---label for="pid">Patient ID</label--->
+    <!-- - <input type="text" id="pid" name="pid" required--->
+
+    <!--  label for="drid">Doctor ID</label--->
+    <!-- input type="text" id="drid" name="drid" required-->
+    
+    <label for="adremail">DrEmail</label>
+    <input type="text" id="dreamil" name="dreamil" placeholder="email" required > 
+
+    <label for="adate">Date</label>
+    <input type="text" id="adate" name="adate" placeholder="YYYY-MM-DD" required >
+
+    <label for="atime">Time</label>
+    <input type="text" id="atime" name="atime" placeholder="HH:MM" required >
+
+    <label for="astatus">Status</label>
+    <input type="text" id="astatus" name="astatus" required>
+    
+    
+     <label for="pdisease">Disease</label>
+    <input type="text" id="pdisease" name="pdisease" required>
+    
+
+    <button type="submit">Book</button>
+    
+   
+  </form>
+</body>
+</html>

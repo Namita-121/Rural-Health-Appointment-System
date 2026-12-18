@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="ISO-8859-1">
+  <title>Doctor Register</title>
+  <style>
+    body {
+      background-color: #fff0f5;
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    form {
+      background-color: #ffe4ec;
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+
+    label {
+      display: block;
+      margin: 10px 0 5px;
+      color: #ad1457;
+      font-weight: bold;
+    }
+
+    input {
+      width: 250px;
+      padding: 10px;
+      border: 1px solid #f8bbd0;
+      border-radius: 5px;
+      outline: none;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      background-color: #f8bbd0;
+      color: #880e4f;
+      border: none;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #ec407a;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+  <form action="Doctor_Register" method="post">
+    <label>Dr Name</label>
+    <input type="text" name="drname">
+
+    <label>Dr Specialization</label>
+    <input type="text" name="drspecialization">
+
+    <label>Dr Contact</label>
+    <input type="text" name="drcontact">
+
+    <label>Dr Email</label>
+    <input type="text" name="dremail">
+
+    <label>Dr Password</label>
+    <input type="text" name="drpassword">
+    
+   
+    <button type="submit">Add Doctor</button>
+  </form>
+</body>
+</html>

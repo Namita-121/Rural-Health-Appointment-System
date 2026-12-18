@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="ISO-8859-1">
+  <title>Add Prescription</title>
+  <style>
+    body {
+      background-color: #ffe6f0; /* soft pastel pink background */
+      font-family: Arial, sans-serif;
+      color: #333;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    form {
+      background-color: #fff0f5; /* very light pink box */
+      padding: 40px;
+      border-radius: 15px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+      width: 350px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 20px;
+      border: 2px solid #f7c6d9;
+      border-radius: 8px;
+      background-color: #fff;
+    }
+
+    input[type="text"]::placeholder {
+      color: #c78fa2;
+    }
+
+    button {
+      width: 100%;
+      padding: 12px;
+      background-color: #f7c6d9;
+      border: none;
+      border-radius: 8px;
+      color: #333;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    button:hover {
+      background-color: #f5b0c6;
+    }
+  </style>
+</head>
+<body>
+  <form action="Add_Prescriptions" method="post">
+   <label for="prtext">PID</label>
+    <input type="text" id="pid" name="pid" placeholder="pid" required>
+    
+     <label for="prtext">Disease</label>
+    <input type="text" id="pdisease" name="pdisease" placeholder="pdisease" required>
+   
+
+    <label for="prtext">Prescription</label>
+    <input type="text" id="prtext" name="prtext" placeholder="Prescription" required>
+
+    <label for="prdate">Date</label>
+    <input type="text" id="prdate" name="prdate" placeholder="YYYY-MM-DD" required>
+
+    <button type="submit">Add Prescription</button>
+  </form>
+</body>
+</html>
